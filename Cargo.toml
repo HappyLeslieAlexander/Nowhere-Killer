@@ -1,0 +1,18 @@
+[package]
+name = "nowhere-killer"
+version = "0.1.0"
+edition = "2021"
+description = "Passive DPI detector for Nowhere Protocol (NW3) TLS and QUIC tunnels"
+license = "GPL-3.0-only"
+publish = false
+
+[dependencies]
+aes = "0.8"
+aes-gcm = "0.10"
+clap = { version = "4.5", features = ["derive"] }
+hkdf = "0.12"
+md-5 = "0.10"
+pcap = "2.5"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
